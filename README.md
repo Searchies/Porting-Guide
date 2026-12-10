@@ -6,15 +6,14 @@ There are 2 ways you can port your mod to a different Minecraft version.
 Personally I stick with Option 2 so I can make a Modrinth release with a bunch of different versions, however Option 1 is much easier if your mod is purely for Apostasy.
 
 ## Global Settings
-Some things in the porting process are used in both options, so you'll need to follow these steps no matter which 
-option you choose.
+All of these steps need to be done before proceeding with Option 1 & 2
 
 ### Switch from Yarn to Mojang Mappings
-- If you are still using Yarn (for some reason???) then follow this guide to migrate to Mojang
-  Mappings - https://wiki.fabricmc.net/tutorial:migratemappings since 26.X+ all uses MojMaps
+If you are still using Yarn (for some reason???) then follow this guide to migrate to Mojang
+  Mappings - https://wiki.fabricmc.net/tutorial:migratemappings since 26.X+ uses MojMaps
 
-Starting with 26.1, Minecraft now requires Java 25+ so you'll need to first change that in your IntelliJ settings
 ### Change IntelliJ settings
+Starting with 26.1, Minecraft now requires Java 25+ so you'll need to first change that in your IntelliJ settings
 - Go to File → Settings → Build, Execution and Deployment → Build Tools → Gradle → change Gradle JVM to Java 25
   ![java-gradle.png](images/java-gradle.png)
 - Next go to File → Project Structure → under SDK: select Java 25 
