@@ -2,7 +2,6 @@
 There are 2 ways you can port your mod to a different Minecraft version.
 1. Completely change the codebase to only work for the changed Minecraft version.
 2. Multiversion your mod using Stonecutter.
-<br>
 
 Personally I stick with Option 2 so I can make a Modrinth release with a bunch of different versions, however Option 1 is much easier if your mod is purely for Apostasy.
 
