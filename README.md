@@ -15,10 +15,12 @@ If you are still using Yarn (for some reason???) then follow this guide to migra
 ### Change IntelliJ settings
 Starting with 26.1, Minecraft now requires Java 25+ so you'll need to first change that in your IntelliJ settings
 - Go to File → Settings → Build, Execution and Deployment → Build Tools → Gradle → change Gradle JVM to Java 25
+
   ![java-gradle.png](images/java-gradle.png)
-- Next go to File → Project Structure → under SDK: select Java 25 
+
+- Next go to File → Project Structure → under SDK: select Java 25
+
   ![java-project-sdk.png](images/java-project-sdk.png)
-<br>
 
 Now that we have Java 25, we'll also need to upgrade our Gradle to the most recent version, to work with our new 
 version of Loom too.
@@ -179,7 +181,7 @@ plugins {
     id 'maven-publish'
 }
 ```
-Replace dependencies using property().
+Replace dependencies using property() and replace loom version.
 ```java
 dependencies {
     //minecraft "com.mojang:minecraft:${project.minecraft_version}"
@@ -248,9 +250,10 @@ look at. [Bauen](https://github.com/Searchies/Bauen/commit/bef55a921e9c79d2b1732
 ## Helpful Tips
 
 ### How do I switch versions?
-I would recommend highly to install the 'Stonecutter Dev' IntelliJ plugin and you'll be able to change versions using 
-the option at the top left. 
+I would recommend highly to install the 'Stonecutter Dev' IntelliJ plugin and you'll be able to change versions using the option at the top left. 
+
 ![img.png](images/switch-version.png)
+
 Be patient as it doesn't switch versions instantly, because gradle needs to do it's thing.
 
 ### How does datagen work?
